@@ -10,21 +10,6 @@
 
 <br />
 
-### 👋 About Me
-
-> *"Coba-coba siapatau bisa diteruskan."*
-
-Saya **Muhamad Dio Anugraha** (`@mudio24`), seorang developer yang gemar bereksperimen membangun solusi praktis di berbagai bidang — mulai dari sistem manajemen jaringan (**IPAM & FTTH**), otomasi perangkat, aplikasi **Web & Mobile**, hingga eksplorasi **AI & IoT**.
-
-- 🌐 **Web & Backend:** Membangun aplikasi operasional menggunakan **Laravel**, **PHP**, **Express.js**, dan **Tailwind CSS**
-- 📱 **Mobile Development:** Mengembangkan aplikasi cross-platform dengan **Ionic**, **Angular**, **Capacitor**, dan **TypeScript**
-- 📡 **Network & Automation:** Otomasi konfigurasi perangkat dan sistem pendukung NOC/FTTH berbasis **Python**
-- 🤖 **AI & IoT Exploration:** Mengintegrasikan Machine Learning (IDS), API AI (Groq), dan monitoring IoT
-
----
-
-### 🛠️ Tech Stack & Tools
-
 <div align="center">
 
 **Languages**  
