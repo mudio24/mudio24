@@ -1,8 +1,4 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:450a0a,50:991b1b,100:d97706&height=180&section=header&text=Muhamad%20Dio%20Anugraha&fontSize=34&fontColor=FEF3C7&animation=fadeIn&fontAlignY=38&desc=Web%20%E2%80%A2%20Mobile%20%E2%80%A2%20Network%20Automation%20%E2%80%A2%20AI%20%26%20IoT&descAlignY=60&descSize=15" width="100%" />
-</div>
-
-<div align="center">
   <a href="https://github.com/mudio24">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=F59E0B&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Dio+(@mudio24)+%F0%9F%91%8B;Building+Web+%26+Mobile+Applications;Exploring+Network+Automation+%26+FTTH+Systems;Coba-coba+siapa+tahu+bisa+diteruskan+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
