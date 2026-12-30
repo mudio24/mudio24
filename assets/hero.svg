@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 224" width="880" height="224" role="img" aria-label="Muhamad Dio Anugraha — Software and Network Systems">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D11" />
+      <stop offset="55%" stop-color="#130A0D" />
+      <stop offset="100%" stop-color="#0D1016" />
+    </linearGradient>
+
+    <radialGradient id="crimsonGlow" cx="88%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#7F1D1D" stop-opacity="0.34" />
+      <stop offset="60%" stop-color="#450A0A" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0B0D11" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="goldGlow" cx="12%" cy="92%" r="48%">
+      <stop offset="0%" stop-color="#B45309" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#0B0D11" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="topAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B0D11" stop-opacity="0" />
+      <stop offset="25%" stop-color="#991B1B" stop-opacity="0.85" />
+      <stop offset="60%" stop-color="#D4AF37" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#0B0D11" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.32" />
+      <stop offset="45%" stop-color="#7F1D1D" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#21262D" stop-opacity="0.85" />
+    </linearGradient>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.03" stroke-width="0.75" />
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="878" height="222" rx="14" />
+    </clipPath>
+
+    <style>
+      .overline {
+        font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace;
+        font-size: 11px;
+        font-weight: 600;
+        fill: #D4AF37;
+        letter-spacing: 2.6px;
+      }
+      .title {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif;
+        font-size: 33px;
+        font-weight: 700;
+        fill: #F9FAFB;
+        letter-spacing: -0.6px;
+      }
+      .subtitle {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif;
+        font-size: 14.5px;
+        font-weight: 400;
+        fill: #9CA3AF;
+        letter-spacing: 0.2px;
+      }
+      .quote {
+        font-family: Georgia, 'Times New Roman', serif;
+        font-size: 13.5px;
+        font-style: italic;
+        fill: #D1D5DB;
+      }
+      .meta {
+        font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace;
+        font-size: 11px;
+        font-weight: 500;
+        fill: #8B949E;
+        letter-spacing: 1.6px;
+      }
+      .pulse-dot {
+        animation: pulse 2.8s ease-in-out infinite;
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.32; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="1" y="1" width="878" height="222" fill="url(#bgGrad)" />
+    <rect x="1" y="1" width="878" height="222" fill="url(#crimsonGlow)" />
+    <rect x="1" y="1" width="878" height="222" fill="url(#goldGlow)" />
+    <rect x="1" y="1" width="878" height="222" fill="url(#grid)" />
+
+    <!-- Top refined gradient hairline -->
+    <rect x="40" y="1" width="800" height="1.5" fill="url(#topAccent)" />
+
+    <!-- Subtle geometric corner accent -->
+    <circle cx="810" cy="42" r="110" fill="none" stroke="#D4AF37" stroke-opacity="0.06" stroke-width="1" />
+    <circle cx="810" cy="42" r="165" fill="none" stroke="#991B1B" stroke-opacity="0.08" stroke-width="1" />
+  </g>
+
+  <!-- Card border -->
+  <rect x="1" y="1" width="878" height="222" rx="14" fill="none" stroke="url(#borderGrad)" stroke-width="1.2" />
+
+  <!-- Overline with subtle status dot -->
+  <circle class="pulse-dot" cx="48" cy="48" r="3.5" fill="#D4AF37" />
+  <text x="61" y="52" class="overline">MUDIO24  /  SOFTWARE &amp; NETWORK ENGINEERING</text>
+
+  <!-- Name & Focus -->
+  <text x="44" y="101" class="title">Muhamad Dio Anugraha</text>
+  <text x="44" y="131" class="subtitle">Web &amp; Mobile Applications  ·  FTTH &amp; Network Automation  ·  Applied AI</text>
+
+  <!-- Horizontal hairline divider -->
+  <line x1="44" y1="162" x2="836" y2="162" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1" />
+
+  <!-- Footer bar inside hero -->
+  <rect x="44" y="182" width="2.5" height="15" rx="1" fill="#D4AF37" fill-opacity="0.85" />
+  <text x="56" y="194" class="quote">“Coba-coba, siapa tahu bisa diteruskan.”</text>
+  <text x="836" y="194" text-anchor="end" class="meta">LARAVEL · IONIC · PYTHON · TS</text>
+</svg>
