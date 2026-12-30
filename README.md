@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Muhamad Dio Anugraha" />
+  <img src="./assets/hero.svg" width="100%" alt="Dio Nugraha" />
 </div>
 
 <br />
